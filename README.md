@@ -1,16 +1,13 @@
-## Hi there 👋
+### hello from Malaysia, i'm BananaYard196 👋
 
-<!--
-**BananaYard196/BananaYard196** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Malaysia.
 
-Here are some ideas to get you started:
+- probably overthinking a database schema right now
+- learning Node.js the slow way
+- keeps notes about indie web projects that will never be published
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-profile-trophy.vercel.app/?username=BananaYard196&theme=dark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=BananaYard196&hide_border=true&theme=rogue" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Node.js-ff7b72?style=for-the-badge&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeScript-ff7b72?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-ff7b72?style=for-the-badge&logoColor=white" alt="React" />
